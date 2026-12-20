@@ -256,3 +256,5 @@ input:focus, select:focus, textarea:focus { outline: 2px solid var(--sage); bord
   .fl { opacity: 0.35; }
   .task-table th, .task-table td { padding: 8px; font-size: 0.85rem; }
 }
+h1, h2, h3, .ring-text { font-variant-numeric: lining-nums; font-feature-settings: "lnum" 1; }
+.page-header h2 { margin: 0; }
